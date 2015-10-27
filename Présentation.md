@@ -1,4 +1,4 @@
-**Projet 5A - ESIEA**
+**Projet 5A (AIL) - ESIEA**
  - **Module :** Programmation web
  - **Enseignant :** VAN ELSUVE
  - **Langage de programmation :** Spring Boot (Java) / AngularJS (JavaScript)
