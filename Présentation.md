@@ -9,6 +9,6 @@
 - Jonsan UTHTHIYUTHTHATHEVANAR (5A CFA)
 
 **Description :** 
-MyBlog est un blog commun à tous les membres du site. Les utilisateurs peuvent y ajouter, modifier et supprimer des articles ainsi que des commentaires. Le site met aussi à la disposition des membres un chat permettant de communiquer directement entre eux.
+MyBlog est un blog commun à tous les membres du site web. Les utilisateurs peuvent y ajouter, modifier et supprimer des articles ainsi que des commentaires. Le site met aussi à la disposition des membres un chat permettant de communiquer directement entre eux.
 
-Le côté serveur utilise entièrement le framework Spring Boot. Le côté client quant à lui est codé en AngularJS.
+Le côté serveur utilise entièrement le framework Spring Boot. Quant au côté client, le site est codé en AngularJS.
