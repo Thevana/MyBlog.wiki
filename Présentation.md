@@ -1,0 +1,14 @@
+**Projet 5A - ESIEA**
+ - **Module :** Programmation web
+ - **Enseignant :** VAN ELSUVE
+ - **Langage de programmation :** Spring Boot (Java) / AngularJS (JavaScript)
+
+**Développeurs :**
+- Olivier GHAFARI (5A)
+- Zakaria SOUDI (5A)
+- Jonsan UTHTHIYUTHTHATHEVANAR (5A CFA)
+
+**Description :** 
+MyBlog est un blog commun à tous les membres du site. Les utilisateurs peuvent y ajouter, modifier et supprimer des articles ainsi que des commentaires. Le site met aussi à la disposition des membres un chat permettant de communiquer directement entre eux.
+
+Le côté serveur utilise entièrement le framework Spring Boot. Le côté client quant à lui est codé en AngularJS.
