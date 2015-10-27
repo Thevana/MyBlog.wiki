@@ -10,6 +10,6 @@
 ## 3.2. Modification de commentaires
 ## 3.3. Suppression de commentaires
 
-# 4. Le chat de MyBlog
+# 4. Le chat
 
 
