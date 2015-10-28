@@ -10,7 +10,7 @@ Après s'être authentifié, vous serez directement redirigé vers le blog, qui 
 
 # 2. Gestion des articles
 
-A partir du blog, il est très aisé de gérer vos articles et de consulter ceux postés par les autres membres à travers le "Timeline" votre page personnalisé.
+A partir du blog, il est très aisé de gérer vos articles et de consulter ceux postés par les autres membres à travers le "Timeline" de votre page personnalisé.
 
 ## 2.1. Ajout d'articles
 
@@ -24,7 +24,7 @@ Si l'ajout de votre article s'est bien déroulé, vous aurez une confirmation co
 
 ## 2.2. Modification d'articles
 
-Vous pouvez modifier seulement vos articles, en cliquant sur le bouton "Modifier" associé à votre article. Cette action vous redirigera vers l'edition de votre article : 
+Vous pouvez modifier seulement vos articles, en cliquant sur le bouton "Modifier" associé à votre article. Cette action vous redirigera vers l'édition de votre article : 
 
 ![Modifier article](https://github.com/Thevana/Images/blob/master/Images/ModifierArticle.PNG)
 
@@ -36,7 +36,7 @@ Vous pouvez supprimer seulement vos articles, en cliquant sur le bouton "Supprim
 
 # 3. Gestion des commentaires
 
-De la même manière que pour la gestion des articles, il est aussi très aisé de créer, modifier ou supprimer vos commentaires mais aussi de consulter ceux des autres à travers le "Timeline" votre page personnalisé.
+De la même manière que pour la gestion des articles, il est aussi très aisé de créer, modifier ou supprimer vos commentaires mais aussi de consulter ceux des autres membres à travers le "Timeline" de votre page personnalisé.
 
 ## 3.1. Ajout de commentaires
 
