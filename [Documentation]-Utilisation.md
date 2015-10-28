@@ -24,7 +24,7 @@ Si l'ajout de votre article s'est bien déroulé, vous aurez une confirmation co
 
 ## 2.2. Modification d'articles
 
-Vous pouvez modifier seulement vos articles, en cliquant sur le bouton "Modifier" associé à votre article :  
+Vous pouvez modifier seulement vos articles, en cliquant sur le bouton "Modifier" associé à votre article. Cette action vous redirigera vers l'edition de votre article :   
 
 ![Modifier article](https://github.com/Thevana/Images/blob/master/Images/ModifierArticle.PNG)
 
