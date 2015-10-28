@@ -9,7 +9,15 @@ Après s'être authentifié, vous serez directement redirigé vers le blog enti�
 ![Page perso](https://github.com/Thevana/Images/blob/master/Images/AuthentificationOK.PNG)
 
 # 2. Gestion des articles
+
+A partir du blog, il est très aisé de gérer vos articles et de consulter ceux postés par les autres.
+
 ## 2.1. Ajout d'articles
+
+Voici comment vous pouvez ajouter vos articles : 
+
+![Ajouter article](https://github.com/Thevana/Images/blob/master/Images/AjouterArticle.PNG)
+
 ## 2.2. Modification d'articles
 ## 2.3. Suppression d'articles
 
