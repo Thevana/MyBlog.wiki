@@ -39,6 +39,15 @@ Vous pouvez supprimer seulement vos articles, en cliquant sur le bouton "Supprim
 De la même manière que pour la gestion des articles, il est aussi très aisé de créer, modifier ou supprimer vos commentaires mais aussi de consulter ceux des autres à travers le "Timeline" votre page personnalisé.
 
 ## 3.1. Ajout de commentaires
+
+Pour ajouter un commentaire que ça soit pour les articles des autres ou bien la votre, il suffit de simplement cliqué sur le bouton "Commenter" de l'article associé. Une boîte de dialogue vous permettra alors de créer et ajouter votre commentaire : 
+
+![Ajouter commentaire](https://github.com/Thevana/Images/blob/master/Images/Commenter.PNG)
+
+Si l'ajout s'est bien déroulé, une confirmation vous sera alors retournée : 
+
+![Ajouter commentaireOK](https://github.com/Thevana/Images/blob/master/Images/CommenterOK.PNG)
+
 ## 3.2. Modification de commentaires
 ## 3.3. Suppression de commentaires
 
