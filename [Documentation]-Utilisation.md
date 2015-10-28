@@ -10,7 +10,7 @@ Après s'être authentifié, vous serez directement redirigé vers le blog, qui 
 
 # 2. Gestion des articles
 
-A partir du blog, il est très aisé de gérer vos articles et de consulter ceux postés par les autres.
+A partir du blog, il est très aisé de gérer vos articles et de consulter ceux postés par les autres à travers le "Timeline" votre page personnalisé.
 
 ## 2.1. Ajout d'articles
 
@@ -35,6 +35,9 @@ Vous pouvez supprimer seulement vos articles, en cliquant sur le bouton "Supprim
 ![Supprimer article](https://github.com/Thevana/Images/blob/master/Images/SupprimerArticle.PNG)
 
 # 3. Gestion des commentaires
+
+De la même manière que pour la gestion des articles, il est aussi très aisé de créer, modifier ou supprimer vos commentaires mais aussi de consulter ceux des autres à travers le "Timeline" votre page personnalisé.
+
 ## 3.1. Ajout de commentaires
 ## 3.2. Modification de commentaires
 ## 3.3. Suppression de commentaires
