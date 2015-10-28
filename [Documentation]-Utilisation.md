@@ -10,7 +10,7 @@ Après s'être authentifié, vous serez directement redirigé vers le blog, qui 
 
 # 2. Gestion des articles
 
-A partir du blog, il est très aisé de gérer vos articles et de consulter ceux postés par les autres utilisateurs à travers le "Timeline" votre page personnalisé.
+A partir du blog, il est très aisé de gérer vos articles et de consulter ceux postés par les autres membres à travers le "Timeline" votre page personnalisé.
 
 ## 2.1. Ajout d'articles
 
