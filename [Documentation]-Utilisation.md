@@ -53,7 +53,9 @@ Si l'ajout s'est bien déroulé, vous verez votre commentaire sous l'article :
 
 ## 3.2. Modification de commentaires
 
+Vous pouvez modifier seulement vos commentaires, en cliquant sur le bouton "Modifier" associé à votre commentaire. Cette action vous ourvrira une boîte de dialogue permettant de modifier votre commentaire : 
 
+![Modifier commentaire](https://github.com/Thevana/Images/blob/master/Images/ModifierCommentaire.PNG)
 
 ## 3.3. Suppression de commentaires
 
