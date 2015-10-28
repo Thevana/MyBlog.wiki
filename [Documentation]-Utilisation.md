@@ -4,7 +4,7 @@ La page d'accueil du site vous permettra soit de vous authentifier soit de vous 
 
 ![Page d'accueil](https://github.com/Thevana/Images/blob/master/Images/Authentification_Inscription.PNG)
 
-Après vous être authentifier, vous avez directement accès au blog comme ci-dessous : 
+Après que vous soyez authentifié, vous serez directement redirigé vers le blog entièrement personnalisé à votre profil comme montré ci-dessous : 
 
 ![Page perso](https://github.com/Thevana/Images/blob/master/Images/AuthentificationOK.PNG)
 
