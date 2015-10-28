@@ -59,3 +59,7 @@ Vous pouvez supprimer seulement vos commentaire, en cliquant sur le bouton "Supp
 ![Supprimer commentaire](https://github.com/Thevana/Images/blob/master/Images/SupprimerCommentaire.PNG)
 
 # 4. Le chat
+
+Vous avez la possibilité de communiquer entre membre du blog en cliquant tout simplement sur le bouton "Chat" qui se trouve en haut de votre page personnelle à côté du bouton "Déconnexion". Vous serez alors redirigé vers la page de Chat de MyBlog : 
+
+![Chat](https://github.com/Thevana/Images/blob/master/Images/Chat.PNG)
