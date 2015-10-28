@@ -49,6 +49,13 @@ Si l'ajout s'est bien déroulé, vous verez votre commentaire sous l'article :
 ![Ajouter commentaireOK](https://github.com/Thevana/Images/blob/master/Images/CommenterOK.PNG)
 
 ## 3.2. Modification de commentaires
+
+
+
 ## 3.3. Suppression de commentaires
+
+Vous pouvez supprimer seulement vos commentaire, en cliquant sur le bouton "Supprimer" de votre commentaire. Une confirmation vous sera comme même demandée : 
+
+![Supprimer commentaire](https://github.com/Thevana/Images/blob/master/Images/SupprimerCommentaire.PNG)
 
 # 4. Le chat
