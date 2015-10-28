@@ -4,9 +4,12 @@ La page d'accueil du site vous permettra soit de vous authentifier soit de vous 
 
 ![Page d'accueil](https://github.com/Thevana/Images/blob/master/Images/Authentification_Inscription.PNG)
 
-Après s'être authentifié, vous serez directement redirigé vers le blog, qui est entièrement personnalisé, comme montré ci-dessous : 
+![Inscription OK](https://github.com/Thevana/Images/blob/master/Images/InscriptionOK.PNG)
+
+Après s'être inscrit et authentifié, vous serez directement redirigé vers le blog, qui est entièrement personnalisé, comme montré ci-dessous : 
 
 ![Page perso](https://github.com/Thevana/Images/blob/master/Images/AuthentificationOK.PNG)
+![Page perso2](https://github.com/Thevana/Images/blob/master/Images/Timeline.PNG)
 
 # 2. Gestion des articles
 
