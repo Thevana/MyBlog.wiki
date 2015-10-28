@@ -1,5 +1,9 @@
 # 1. Authentification / Inscription
 
+La page d'accueil du site vous permet soit de vous authentifier soit de vous inscrire (si vous ne l'avez jamais fait). Voici un exemple : 
+
+![Page d'accueil](https://github.com/Thevana/Images/blob/master/Images/Authentification_Inscription.PNG)
+
 # 2. Gestion des articles
 ## 2.1. Ajout d'articles
 ## 2.2. Modification d'articles
@@ -11,5 +15,3 @@
 ## 3.3. Suppression de commentaires
 
 # 4. Le chat
-
-
