@@ -18,7 +18,16 @@ Voici comment vous pouvez ajouter vos articles :
 
 ![Ajouter article](https://github.com/Thevana/Images/blob/master/Images/AjouterArticle.PNG)
 
+Si l'ajout de votre article s'est bien déroulé, vous aurez une confirmation comme ci-dessous : 
+
+![Ajouter article OK](https://github.com/Thevana/Images/blob/master/Images/AjouterArticleOK.PNG)
+
 ## 2.2. Modification d'articles
+
+Vous pouvez modifier seulement vos articles, en cliquant sur le bouton "Modifier" associé à votre article :  
+
+![Modifier article](https://github.com/Thevana/Images/blob/master/Images/ModifierArticle.PNG)
+
 ## 2.3. Suppression d'articles
 
 # 3. Gestion des commentaires
