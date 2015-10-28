@@ -1,6 +1,6 @@
 # 1. Authentification / Inscription
 
-La page d'accueil du site vous permet soit de vous authentifier soit de vous inscrire (si vous ne l'avez jamais fait). Voici un exemple : 
+La page d'accueil du site vous permettra soit de vous authentifier soit de vous inscrire (si vous ne l'avez jamais fait). Voici un exemple : 
 
 ![Page d'accueil](https://github.com/Thevana/Images/blob/master/Images/Authentification_Inscription.PNG)
 
