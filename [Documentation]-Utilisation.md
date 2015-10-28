@@ -44,7 +44,7 @@ Pour ajouter un commentaire que ça soit pour les articles des autres ou bien la
 
 ![Ajouter commentaire](https://github.com/Thevana/Images/blob/master/Images/Commenter.PNG)
 
-Si l'ajout s'est bien déroulé, une confirmation vous sera alors retournée : 
+Si l'ajout s'est bien déroulé, vous verez votre commentaire sous l'article : 
 
 ![Ajouter commentaireOK](https://github.com/Thevana/Images/blob/master/Images/CommenterOK.PNG)
 
