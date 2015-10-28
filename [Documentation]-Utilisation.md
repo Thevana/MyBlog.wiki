@@ -24,11 +24,15 @@ Si l'ajout de votre article s'est bien déroulé, vous aurez une confirmation co
 
 ## 2.2. Modification d'articles
 
-Vous pouvez modifier seulement vos articles, en cliquant sur le bouton "Modifier" associé à votre article. Cette action vous redirigera vers l'edition de votre article :   
+Vous pouvez modifier seulement vos articles, en cliquant sur le bouton "Modifier" associé à votre article. Cette action vous redirigera vers l'edition de votre article : 
 
 ![Modifier article](https://github.com/Thevana/Images/blob/master/Images/ModifierArticle.PNG)
 
 ## 2.3. Suppression d'articles
+
+Vous pouvez supprimer seulement vos articles, en cliquant sur le bouton "Supprimer" associé à votre article. Une confirmation vous sera comme même demandée : 
+
+![Supprimer article](https://github.com/Thevana/Images/blob/master/Images/SupprimerArticle.PNG)
 
 # 3. Gestion des commentaires
 ## 3.1. Ajout de commentaires
