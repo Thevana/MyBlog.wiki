@@ -1,3 +1,5 @@
+### Attention le site est optimisé uniquement pour Mozilla Firefox
+
 # 1. Authentification / Inscription
 
 La page d'accueil du site vous permettra soit de vous authentifier soit de vous inscrire (si vous ne l'avez jamais fait). Voici un exemple : 
