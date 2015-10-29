@@ -1,4 +1,4 @@
-**Vous devez absolument compléter les deux étapes qui vont suivre pour que le Framework de logging fonctionne parfaitement.**
+**Vous devez absolument compléter les deux étapes qui vont suivre pour que le site web fonctionne parfaitement.**
 
 **Pré-requis** : 
 - La version du JDK utilisée doit être supérieure ou égale à **JavaSE-1.8**
