@@ -22,7 +22,7 @@
 
 - Dans "**Eclipse**", exécutez le fichier java "**MyBlog/BackEnd/src/main/java/myBlog/Application.java**"
 
-**Résultat attendu** : Sur "**Eclipse**", vous devez voir dans la "**console**" apparaître le port "**8080**" du serveur.
+**Résultat attendu** : Sur "**Eclipse**", vous devez voir dans la "**Console**" apparaître le port "**8080**" du serveur.
 
 # 3. Etape 3 : Lancement du site
 
