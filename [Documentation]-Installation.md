@@ -16,17 +16,17 @@
 - Cliquez ensuite sur "**Browse**" et sélectionnez le dossier que vous avez dé-zippez
 - Dans "**Projects**" sélectionnez "**/BackEnd/pom.xml**" et cliquez sur "**Finish**"
 
-**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir apparaître dans l'arborescence des projets, le projet "**MyBlog**".
+**Résultat attendu** : Sur "**IDE Eclipse**", vous devez voir apparaître dans l'arborescence des projets, le projet "**MyBlog**".
 
 # 2. Etape 2 : Lancement du serveur
 
 - Dans "**IDE Eclipse**", exécutez le fichier java "**MyBlog/BackEnd/src/main/java/myBlog/Application.java**"
 
-**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir dans la console apparaître le port "**8080**" du serveur.
+**Résultat attendu** : Sur "**IDE Eclipse**", vous devez voir dans la "**console**" apparaître le port "**8080**" du serveur.
 
 # 3. Etape 3 : Lancement du site
 
-- Ouvrir avec le navigateur Mozilla Firefox le fichier "*MyBlog/FrontEnd/index.html*"
+- Ouvrir avec le navigateur "**Mozilla Firefox**" le fichier "**MyBlog/FrontEnd/index.html**"
 
 Voilà ! Vous avez terminé l'installation... Bravo ;)
 
