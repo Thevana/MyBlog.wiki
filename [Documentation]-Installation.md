@@ -7,14 +7,15 @@
 
 # 1. Etape 1 : Installation du BackEnd
 
-- Téléchargez le fichier "**Framework_logging_v1.0.jar**" ici : https://github.com/Projets4A/Logging/releases/
-- Ouvrir votre projet personnel avec l'IDE Eclipse
-- Cliquez droit sur votre projet puis cliquez sur "Properties"
-- Dans la nouvelle fenêtre qui vient d'apparaître, cliquez sur "Java Build Path" puis cliquez sur l'onglet "Librairies"
-- Cliquez sur "Add External JARs" puis choisissez le fichier "**Framework_logging_v1.0.jar**" que vous avez téléchargé en tout premier
-- Cliquez sur OK
+- Téléchargez le zip "**MyBlog_V01.00.zip**" ici : https://github.com/Thevana/MyBlog/releases
+- Dé-zippez le fichier téléchargé
+- Ouvrir votre "**IDE Eclipse**"
+- Cliquez dans l'IDE sur "**File/Import...**"
+- Dans la nouvelle fenêtre qui vient de s'ouvrir, sélectionnez "**Maven/Existing Maven Projects**" puis cliquez sur "**Next**"
+- Cliquez ensuite sur "**Browse**" et sélectionnez le dossier que vous avez dé-zippez
+- Dans "**Projects**" sélectionnez "*/BackEnd/pom.xml*" et cliquez sur "**Finish**"
 
-**Résultat attendu** : Sur l'IDE Eclipse, dans votre projet, vous devez avoir "**Referenced Librairies/Framework_logging_v1.0.jar**"
+**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir apparaître dans l'arborescence "*MyBlog*".
 
 # 2. Etape 2 : Installation du FrontEnd
 
