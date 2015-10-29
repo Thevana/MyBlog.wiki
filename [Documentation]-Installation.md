@@ -1,7 +1,7 @@
 **Pré-requis** : 
 - Une version assez récente du **JDK**
 - Une version assez récente de **Maven**
-- Une version assez récente de l'IDE **Eclipse**
+- Une version assez récente du **IDE Eclipse**
 - Une version assez récente du navigateur **Mozilla Firefox**
 
 **Vous devez absolument compléter les trois étapes qui vont suivre pour que le site web fonctionne parfaitement.**
