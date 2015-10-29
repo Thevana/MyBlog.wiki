@@ -30,4 +30,4 @@
 
 Voilà ! Vous avez terminé l'installation... Bravo ;)
 
-_Maintenant vous pouvez regarder comment utiliser le site ici : https://github.com/Thevana/MyBlog/wiki/%5BDocumentation%5D-Utilisation _
+_Maintenant vous pouvez regarder comment utiliser le site ici :_ https://github.com/Thevana/MyBlog/wiki/%5BDocumentation%5D-Utilisation
