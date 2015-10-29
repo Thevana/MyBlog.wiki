@@ -1,6 +1,6 @@
 **Pré-requis** : 
-- Une version assez récente du JDK
-- Une version assez récente de Maven
+- Une version assez récente du **JDK**
+- Une version assez récente de **Maven**
 - Une version assez récente de l'IDE **Eclipse**
 - Une version assez récente du navigateur **Mozilla Firefox**
 
@@ -24,8 +24,10 @@
 
 **Résultat attendu** : Sur l'IDE Eclipse, vous devez voir dans la console apparaître le port 8080 du serveur.
 
-# 3.
+# 3. Etape 3 : Lancement du site
 
-Voilà ! Vous avez terminé l'installation du Framework dans votre projet... Bravo ;)
+- Ouvrir avec le navigateur Mozilla Firefox le fichier "*MyBlog/FrontEnd/index.html*"
 
-_Maintenant vous pouvez regarder comment l'utiliser ici : https://github.com/Projets4A/Logging/wiki/%5BDocumentation%5D-Utilisation_
+Voilà ! Vous avez terminé l'installation... Bravo ;)
+
+_Maintenant vous pouvez regarder comment utiliser le site ici : https://github.com/Thevana/MyBlog/wiki/%5BDocumentation%5D-Utilisation
