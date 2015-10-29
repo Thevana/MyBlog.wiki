@@ -14,15 +14,15 @@
 - Cliquez dans l'IDE sur "**File/Import...**"
 - Dans la nouvelle fenêtre qui vient de s'ouvrir, sélectionnez "**Maven/Existing Maven Projects**" puis cliquez sur "**Next**"
 - Cliquez ensuite sur "**Browse**" et sélectionnez le dossier que vous avez dé-zippez
-- Dans "**Projects**" sélectionnez "*/BackEnd/pom.xml*" et cliquez sur "**Finish**"
+- Dans "**Projects**" sélectionnez "**/BackEnd/pom.xml**" et cliquez sur "**Finish**"
 
-**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir apparaître dans l'arborescence des projets, le projet "*MyBlog*".
+**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir apparaître dans l'arborescence des projets, le projet "**MyBlog**".
 
 # 2. Etape 2 : Lancement du serveur
 
-- Dans "*IDE Eclipse*", exécuter le fichier java "**MyBlog/BackEnd/src/main/java/myBlog/Application.java**"
+- Dans "**IDE Eclipse**", exécutez le fichier java "**MyBlog/BackEnd/src/main/java/myBlog/Application.java**"
 
-**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir dans la console apparaître le port 8080 du serveur.
+**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir dans la console apparaître le port "**8080**" du serveur.
 
 # 3. Etape 3 : Lancement du site
 
