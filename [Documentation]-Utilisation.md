@@ -1,4 +1,4 @@
-### Attention le site est optimisé uniquement pour Mozilla Firefox
+_Attention le site est optimisé uniquement pour Mozilla Firefox_
 
 # 1. Authentification / Inscription
 
