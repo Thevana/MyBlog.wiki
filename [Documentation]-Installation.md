@@ -2,10 +2,10 @@
 
 **Pré-requis** : 
 - La version du JDK utilisée doit être supérieure ou égale à **JavaSE-1.8**
-- Une version assez récente de l'IDE **Eclipse**.
-- Une version assez récente du navigateur Mozilla Firefox
+- Une version assez récente de l'IDE **Eclipse**
+- Une version assez récente du navigateur **Mozilla Firefox**
 
-# 1. Etape 1 : Installation du *.jar
+# 1. Etape 1 : Installation du BackEnd
 
 - Téléchargez le fichier "**Framework_logging_v1.0.jar**" ici : https://github.com/Projets4A/Logging/releases/
 - Ouvrir votre projet personnel avec l'IDE Eclipse
@@ -16,7 +16,7 @@
 
 **Résultat attendu** : Sur l'IDE Eclipse, dans votre projet, vous devez avoir "**Referenced Librairies/Framework_logging_v1.0.jar**"
 
-# 2. Etape 2 : Installation du fichier "logging.properties"
+# 2. Etape 2 : Installation du FrontEnd
 
 - Téléchargez le fichier "**logging.properties**" ici : https://github.com/Projets4A/Logging/releases/
 - Placez le fichier téléchargé à la racine de votre projet
