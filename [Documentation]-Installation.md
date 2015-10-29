@@ -1,9 +1,10 @@
-**Vous devez absolument compléter les deux étapes qui vont suivre pour que le site web fonctionne parfaitement.**
-
 **Pré-requis** : 
-- La version du JDK utilisée doit être supérieure ou égale à **JavaSE-1.8**
+- Une version assez récente du JDK
+- Une version assez récente de Maven
 - Une version assez récente de l'IDE **Eclipse**
 - Une version assez récente du navigateur **Mozilla Firefox**
+
+**Vous devez absolument compléter les trois étapes qui vont suivre pour que le site web fonctionne parfaitement.**
 
 # 1. Etape 1 : Installation du BackEnd
 
@@ -15,13 +16,15 @@
 - Cliquez ensuite sur "**Browse**" et sélectionnez le dossier que vous avez dé-zippez
 - Dans "**Projects**" sélectionnez "*/BackEnd/pom.xml*" et cliquez sur "**Finish**"
 
-**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir apparaître dans l'arborescence "*MyBlog*".
+**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir apparaître dans l'arborescence des projets, le projet "*MyBlog*".
 
-# 2. Etape 2 : Installation du FrontEnd
+# 2. Etape 2 : Lancement du serveur
 
-- Téléchargez le fichier "**logging.properties**" ici : https://github.com/Projets4A/Logging/releases/
-- Placez le fichier téléchargé à la racine de votre projet
+- Dans "*IDE Eclipse*", exécuter le fichier java "**MyBlog/BackEnd/src/main/java/myBlog/Application.java**"
 
+**Résultat attendu** : Sur l'IDE Eclipse, vous devez voir dans la console apparaître le port 8080 du serveur.
+
+# 3.
 
 Voilà ! Vous avez terminé l'installation du Framework dans votre projet... Bravo ;)
 
